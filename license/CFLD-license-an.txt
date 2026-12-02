@@ -1,0 +1,10 @@
+1) All components created by the CFLD developers must be distributed under this license; they may not be recompiled into other code or distributed in any form other than the original source code.
+2) If our CFLD software or any CFLD components are distributed, the distributor must provide attribution to us; this requirement applies whenever our components are used for any purpose and subsequently distributed.
+3) Creating a fork or a separate project based on CFLD requires written permission from the developers.
+4) CFLD shall always remain free of charge.
+5) Prohibition of forks — Creating a fork, a renamed project, or a separate product based on CFLD requires written permission from the developers.
+6) No warranties — CFLD is provided "as is." The developers are not liable for crashes, data loss, or any other form of damage.
+7) No warranties — CFLD is provided "as is." The developers are not liable for crashes, data loss, or any other form of damage.
+8) Third parties — CFLD may include components governed by other licenses (e.g., Sodium under the PolyForm Shield license, Fabric under the MIT license). Such components remain subject to their respective licenses; the CFLD license does not supersede them.
+9) License changes — The CFLD developers reserve the right to modify the license for future versions. Older versions remain subject to the license under which they were originally released.
+10) Revocation — The developers may revoke permission to use CFLD for a specific individual or project in the event of a violation of any of the terms set forth in points 1–9.

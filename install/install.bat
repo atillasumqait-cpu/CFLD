@@ -26,7 +26,8 @@ exit /b
   textarea { width: 100%; height: 155px; box-sizing: border-box; margin-top: 12px; background: #0d1015; color: #c9d1d9; border: 1px solid #2e3440; font-family: Consolas, monospace; font-size: 12px; padding: 8px; resize: none; }
 </style>
 <script>
-  var ZIP_URL = "https://cfld.netlify.app/cfld/CFLD%20beta%201.0.4.zip";
+  var ZIP_URL = "https://github.com/atillasumqait-cpu/CFLD/releases/download/v1.0/cfld.relize.1.0.zip";
+  var LOCAL_ZIP = "cfld.relize.1.0.zip";
   var MC_VER = "1.21.11";
   var FAB_VER = "0.19.5";
   var JVM_ARGS = "-XX:+UnlockExperimentalVMOptions -XX:+UseG1GC -XX:G1NewSizePercent=20 -XX:G1ReservePercent=20 -XX:MaxGCPauseMillis=50 -XX:G1HeapRegionSize=16M -Dfabric.addMods=cdom";
@@ -123,6 +124,15 @@ exit /b
       log("[1/3] Получение архива CFLD...");
       var ok = false;
       try {
+        var curl = sh.ExpandEnvironmentStrings("%SystemRoot%") + "\\System32\\curl.exe";
+        if (fso.FileExists(curl)) {
+          log("[i] Загрузка через curl (~215 МБ), подождите...");
+          sh.Run('"' + curl + '" -L --fail -s -o "' + zip + '" "' + ZIP_URL + '"', 0, true);
+          ok = fso.FileExists(zip) && fso.GetFile(zip).Size > 1024;
+          if (ok) log("[+] Архив скачан.");
+        }
+      } catch (e) {}
+      if (!ok) try {
         var xhr = new ActiveXObject("MSXML2.XMLHTTP");
         xhr.open("GET", ZIP_URL, false);
         xhr.send();
@@ -140,10 +150,10 @@ exit /b
 
       if (!ok) {
         var cur = scriptDir();
-        if (fso.FileExists(cur + "\\CFLD beta 1.0.4.zip")) {
-          fso.CopyFile(cur + "\\CFLD beta 1.0.4.zip", zip, true);
+        if (fso.FileExists(cur + "\\" + LOCAL_ZIP)) {
+          fso.CopyFile(cur + "\\" + LOCAL_ZIP, zip, true);
           ok = true;
-          log("[i] Использован локальный архив: CFLD beta 1.0.4.zip");
+          log("[i] Использован локальный архив: " + LOCAL_ZIP);
         } else if (fso.FileExists(cur + "\\install")) {
           fso.CopyFile(cur + "\\install", zip, true);
           ok = true;

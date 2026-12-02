@@ -1,0 +1,10 @@
+1) CFLD tərtibatçıları tərəfindən yaradılmış bütün komponentlər bu lisenziya şərtləri əsasında yayılmalıdır; onlar başqa koda yenidən kompilyasiya edilə bilməz və ya orijinal mənbə kodundan fərqli hər hansı formada yayıla bilməz.
+2) Əgər bizim CFLD proqram təminatımız və ya hər hansı CFLD komponenti yayılarsa, yayan tərəf müəllifliyə istinad etməlidir; bu tələb, komponentlərimiz hər hansı məqsədlə istifadə edildikdən sonra yayıldığı bütün hallara şamil olunur.
+3) CFLD əsasında "fork" (layihənin şaxələndirilməsi) və ya ayrıca layihə yaratmaq üçün tərtibatçıların yazılı icazəsi tələb olunur.
+4) CFLD həmişə ödənişsiz qalmalıdır.
+5) "Fork"ların qadağan edilməsi — CFLD əsasında "fork" yaratmaq, layihənin adını dəyişərək yeni layihə kimi təqdim etmək və ya ayrıca məhsul hazırlamaq üçün tərtibatçıların yazılı icazəsi tələb olunur.
+6) Zəmanət yoxdur — CFLD "olduğu kimi" təqdim olunur. Tərtibatçılar sistemin çökməsi, məlumat itkisi və ya hər hansı digər zərər hallarına görə məsuliyyət daşımırlar.
+7) Zəmanət yoxdur — CFLD "olduğu kimi" təqdim olunur. Tərtibatçılar sistemin çökməsi, məlumat itkisi və ya hər hansı digər zərər hallarına görə məsuliyyət daşımırlar.
+8) Üçüncü tərəflər — CFLD, digər lisenziyalarla tənzimlənən komponentləri (məsələn, "PolyForm Shield" lisenziyası altında olan "Sodium" və ya "MIT" lisenziyası altında olan "Fabric") ehtiva edə bilər. Belə komponentlər öz müvafiq lisenziyalarına tabedir; CFLD lisenziyası həmin lisenziyaları əvəz etmir.
+9) Lisenziya dəyişiklikləri — CFLD tərtibatçıları gələcək versiyalar üçün lisenziya şərtlərini dəyişdirmək hüququnu özlərində saxlayırlar. Köhnə versiyalar isə ilkin buraxıldıqları zaman mövcud olan lisenziya şərtlərinə tabe qalırlar.
+10) İcazənin ləğvi — 1–9-cu bəndlərdə göstərilən şərtlərdən hər hansı biri pozulduğu təqdirdə, tərtibatçılar müəyyən bir şəxs və ya layihə üçün CFLD-dən istifadə icazəsini ləğv edə bilərlər.

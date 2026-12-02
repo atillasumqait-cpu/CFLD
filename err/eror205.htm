@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ошибка загрузки - CFLD</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --panel-bg: #161b22;
+            --accent-color: #238636;
+            --accent-hover: #2ea043;
+            --text-color: #c9d1d9;
+            --text-muted: #8b949e;
+            --border-color: #30363d;
+            --code-bg: #21262d;
+            --error-color: #f85149;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        header {
+            background-color: var(--panel-bg);
+            border-bottom: 1px solid var(--border-color);
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        .container {
+            max-width: 600px;
+            margin: auto;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        h1 {
+            color: #fff;
+            margin: 0 0 0.5rem 0;
+            font-size: 2.5rem;
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+        .error-code {
+            font-size: 4rem;
+            font-weight: bold;
+            color: var(--error-color);
+            margin: 1rem 0;
+            line-height: 1;
+        }
+        .section {
+            background-color: var(--panel-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 6px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+        h2 {
+            color: #fff;
+            margin-top: 0;
+            font-size: 1.5rem;
+        }
+        p {
+            margin-bottom: 1.5rem;
+        }
+        code {
+            background-color: var(--code-bg);
+            padding: 0.2rem 0.4rem;
+            border-radius: 4px;
+            font-family: ui-monospace, SFMono-Regular, SF Mono, Menlo, Consolas, Liberation Mono, monospace;
+            font-size: 90%;
+            color: #ff7b72;
+        }
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: #fff;
+            padding: 0.75rem 1.5rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.2s;
+        }
+        .btn:hover {
+            background-color: var(--accent-hover);
+        }
+        .footer {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            padding: 1.5rem 1rem;
+            border-top: 1px solid var(--border-color);
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>CFLD</h1>
+        <div class="subtitle">Custom Fabric Logic Mods</div>
+    </header>
+
+    <div class="container">
+        <div class="section">
+            <div class="error-code">205</div>
+            <h2>САИТ ОБНАВЛЯЕТСЯ</h2>
+            <p>При попытке зайти на саит проекта <strong>CFLD</strong> произошла ошибка. саит на даном маменте не даступен и обнавляется</p>
+            <p>Код ошибки для отладки: <code>Err_205-app-log</code></p>
+            
+            <div style="margin-top: 2rem;">
+                <a href="/index.html" class="btn">Вернуться на главную</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 CFLD Project. Страница обработки ошибок сборки.
+    </div>
+
+</body>
+</html>
